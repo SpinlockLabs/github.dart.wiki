@@ -1,1 +1,1 @@
-Written by the GitHub for Dart Team
+**Written by the GitHub for Dart Team and Community**
