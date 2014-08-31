@@ -59,15 +59,14 @@
 - [Repository Search Support](https://github.com/DirectMyFile/github.dart/commit/305d1bcb439b188fac9553c6a07ea33f0e3505bd)
 - [Notifications API Support](https://github.com/DirectMyFile/github.dart/commit/11398495adebf68958ef3bce20903acd909f514c)
 
+## v0.6.1
+
+- [Fix Bug in Release API](https://github.com/DirectMyFile/github.dart/commit/64499a376df313f08df1669782f042a912751794)
 ## v0.6.0
 
-- Custom HTTP System!
-- Added Repository Languages Breakdown
-- Ability to change authentication on-the-fly.
-- Everything has been documented.
-- Gists Support
-- API Status Information
-- Major Bug Fixes
+- [Custom HTTP System](https://github.com/DirectMyFile/github.dart/commit/3e1bfe7e45e7b83c32bf0bceb154a791ea3b68d7)
+- [Gists Support](https://github.com/DirectMyFile/github.dart/commit/fe733a36ed1cd7cce89d309e61b14b8b7f8666d8)
+- [API Status Information](https://github.com/DirectMyFile/github.dart/commit/c790bf9edb8e2fb99d879818a8b2ae77b5325f7c)
 
 ## v0.5.9
 
