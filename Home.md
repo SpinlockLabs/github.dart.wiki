@@ -1,3 +1,9 @@
 Welcome to the GitHub for Dart wiki!
 
-**NOTICE: Still a WIP**
+## For Users
+
+- [Changelog](Changelog)
+
+## For Developers
+
+- [Model System](Model System)
