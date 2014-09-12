@@ -1,3 +1,10 @@
+## v1.3.1
+
+- A few bug fixes.
+- New Tests
+- Benchmarks
+- Markdown Generation Library
+
 ## v1.3.0
 - [Button Tweaks](https://github.com/DirectMyFile/github.dart/commit/5f4b5caee79758a9a2ea9eeac1521836d95eb9bd)
 - [Added Emoji Searches](https://github.com/DirectMyFile/github.dart/commit/8ca46c665f844794dca56aa4eeaab5e2c9d2c245)
