@@ -1,3 +1,16 @@
+## v2.0.0
+
+- New Integration Tests
+- Git Data API partially implemented (this is a breaking change)
+- Fixes issues in fetching multiple repositories and users
+- Adds a Markdown Rendering Helper (for rendering markdown in an element)
+- Team Membership Improvements
+- OAuth2 Flow API improved
+- Organization Membership Improved
+- Hook Server is now more customizable
+- Dates Library Fixes
+- Commit JSON Parsing Fixes
+
 ## v1.3.1
 
 - A few bug fixes.
