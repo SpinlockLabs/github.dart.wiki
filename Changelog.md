@@ -1,5 +1,6 @@
 ## v2.0.0
 
+- `File` class renamed to `GitHubFile` (Breaking Change)
 - New Integration Tests (Tests the actual GitHub API).
 - Unit Testing System fully setup.
 - Git Data API partially implemented (this is a breaking change because of the new service system).
