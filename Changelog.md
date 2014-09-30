@@ -1,15 +1,16 @@
 ## v2.0.0
 
-- New Integration Tests
-- Git Data API partially implemented (this is a breaking change)
-- Fixes issues in fetching multiple repositories and users
-- Adds a Markdown Rendering Helper (for rendering markdown in an element)
-- Team Membership Improvements
-- OAuth2 Flow API improved
-- Organization Membership Improved
-- Hook Server is now more customizable
-- Dates Library Fixes
-- Commit JSON Parsing Fixes
+- New Integration Tests (Tests the actual GitHub API).
+- Unit Testing System fully setup.
+- Git Data API partially implemented (this is a breaking change because of the new service system).
+- Fixes issues in fetching multiple repositories and users (fetching was very unreliable).
+- Adds a Markdown Rendering Helper (for rendering markdown in an element).
+- Team Membership API Implemented.
+- OAuth2 Flow API now uses some methods in the HTTP Library.
+- Organization Membership Updated to new API Changes.
+- Hook Server performance improvements.
+- Commit JSON Parsing now handles errors correctly.
+- Add Issue.toggleState() method which toggles it from open to closed or vice-versa.
 
 ## v1.3.1
 
