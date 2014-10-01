@@ -6,16 +6,13 @@ Models are just classes with a few annotations for documentation.
 
 ```dart
 class SomeModel {
-  final GitHub github;
 
   @ApiName("html_url")
-  String url;
+  String htmlUrl;
 
-  SomeModel(this.github);
-
-  static SomeModel fromJSON(GitHub github, input) {
+  static SomeModel fromJSON(input) {
     if (input == null) return null;
-    return new SomeModel(github)
+    return new SomeModel()
         ..url = input['html_url'];
   }
 }
