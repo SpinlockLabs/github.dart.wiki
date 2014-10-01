@@ -12,8 +12,9 @@ class SomeModel {
 
   static SomeModel fromJSON(input) {
     if (input == null) return null;
+
     return new SomeModel()
-        ..url = input['html_url'];
+        ..htmlUrl = input['html_url'];
   }
 }
 ```
