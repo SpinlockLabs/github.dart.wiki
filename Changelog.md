@@ -12,7 +12,7 @@
 - Hook Server performance improvements.
 - Commit JSON Parsing now handles errors correctly.
 - Add `Issue.toggleState()` method which toggles it from open to closed or vice-versa.
-- Add `Issue.isOpen` and `Issue.isClosed` getters
+- Add `Issue.isOpen` and `Issue.isClosed` getters.
 
 ## v1.3.1
 
