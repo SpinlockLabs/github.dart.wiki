@@ -1,3 +1,9 @@
+## v2.1.0
+
+**NOTICE**: This is a major breaking release. This really should have been v2.0.0
+
+- New Service API
+
 ## v2.0.0
 
 - `File` class renamed to `GitHubFile` (Breaking Change)
