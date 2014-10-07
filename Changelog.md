@@ -2,7 +2,8 @@
 
 **NOTICE**: This is a major breaking release. This really should have been v2.0.0
 
-- New Service API
+- New Service based API
+- Git Data API Fully Implemented
 
 ## v2.0.0
 
